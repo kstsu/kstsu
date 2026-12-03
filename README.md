@@ -10,7 +10,3 @@
 <img src="./assets/time-seal.svg" alt="Animated time seal" width="720" height="48"><br>
 <br>
 <div><a href="https://hits.sh/github.com/kstsu/"><img src="https://hits.sh/github.com/kstsu.svg?label=kronies&color=171725&labelColor=171725&style=flat-square" alt="kronie visitor count"></a></div>
-
-<br>
-<div><a>⏳</a><a href="https://www.youtube.com/watch?v=fnp-BwjqBFc"><strong> she says she's perfect and i believe her</strong></a></div>
-</div>
