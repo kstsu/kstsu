@@ -6,7 +6,7 @@
 
 <img src="./assets/kisetsu-glow.svg" alt="kisetsu with a subtle indigo glow" width="720" height="72">
 <br>
-<div>python&nbsp;&nbsp;·&nbsp;&nbsp;ui / ux</div>
+<div>python&nbsp;&nbsp;·&nbsp;&nbsp;ui / ux&nbsp;&nbsp;·&nbsp;&nbsp;fullstack</div>
 <br>
 <img src="./assets/time-seal.svg" alt="Animated time seal" width="720" height="48"><br>
 <br>
