@@ -1,7 +1,6 @@
 <div align="center">
 
-<a href="https://x.com/seeshin_see/status/2032662036887560638/photo/1">
-  <img src="https://github.com/user-attachments/assets/03ee18c6-3477-4163-9832-a4273d49728b" alt="Ouro Kronii birthday live illustration by SEEshin" width="640">
+  <img src="https://github.com/user-attachments/assets/a0a4fdad-ebdb-4cda-862d-2de31a5c9537" alt="euro_sama_and_evil_neuro_sama_vedal_ai_drawn_by_naokomama" width="640">
 </a>
 
 <img src="./assets/kisetsu-glow.svg" alt="kisetsu with a subtle indigo glow" width="720" height="72">
